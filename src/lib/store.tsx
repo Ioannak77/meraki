@@ -87,6 +87,7 @@ export type Settings = {
   starterTasksRemoved?: boolean; // the first-day example tasks have been cleared
   push?: PushPrefs; // phone notifications (synced, so every device plans the same reminders)
   kindWords?: string[]; // your own kind words, mixed into the daily ones
+  added?: string[]; // one-time additions already made on some device (so deleting one doesn't bring it back)
   theme?: "light" | "dark" | "system"; // missing = light
   bigCleanMinutes?: number; // the month-end Big clean's time limit (missing = 2 hours)
 };
